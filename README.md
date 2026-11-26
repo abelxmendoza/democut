@@ -35,6 +35,8 @@ So DemoCut is a **web app first (React + browser capture APIs), wrapped in Elect
 - **Built-in editor** — trim the start/end of each take with sliders, include/exclude and reorder takes, add a title card, and export one edited video (rendered locally via canvas + MediaRecorder; originals are never modified). **Splice all takes** puts every take in the project into the edit in recording order, in one click.
 - **Auto-edit (pause cutting)** — pure Web Audio math, no AI: per take (or all takes at once), DemoCut finds pauses/dead air of 0.6s+ and shows exactly how much time cutting them saves; tick **Cut pauses** and the render export plays the kept segments back-to-back — jump cuts. It's a toggle per take, never forced, and the fast export politely refuses when jump cuts are on (it can't do them).
 - **On-device captions** — **Generate captions** on any take runs Whisper (Transformers.js, Apache-2.0) entirely in your browser: captions play in the library player, download as **.srt**, view/copy as a **transcript**, and optionally **burn into the editor export**. First use downloads the Whisper model once (~78 MB from Hugging Face) plus the speech runtime from this site (~27 MB); after that it's cached and works offline. Nothing is uploaded — transcription happens on your machine.
+- **Take Rescue** — rebuild a take whose screen never recorded, instead of losing the demo (added Nov 5, 2026).
+- **AI Director** — generated logo cards, transcript-based auto-assembly, and a narration draft to speed up finishing a demo (added Nov 4, 2026).
 - **Private by default** — everything runs locally. No upload, no account, no analytics.
 
 ## Deploy the web app (Vercel)
